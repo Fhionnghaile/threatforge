@@ -1,5 +1,7 @@
 # ThreatForge — collaborative threat-modelling board
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/threatforge/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/threatforge)
+
 <!-- at-a-glance -->
 > **A collaborative threat-modelling board: draw an architecture, get STRIDE threats, edit it live with others.**  
 > **Result:** 15 Vitest tests + a clean build; CRDT convergence tested.  
